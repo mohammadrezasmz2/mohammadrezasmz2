@@ -16,9 +16,9 @@
 
 ### [Winter Desktop Effects](https://github.com/mohammadrezasmz2/winter-desktop-effects)
 
-Bring seasonal weather to the Windows desktop with interactive snow, rain, autumn leaves, snowmen and Christmas decorations. Previously known as Wintermas; an independent KoiArt-inspired project for Windows, not affiliated with KoiArt.
+Bring seasonal weather to the Windows desktop with interactive snow, rain, autumn leaves, snowmen and Christmas decorations. The latest Preview 26 has passed automated Windows installation and startup testing. Previously known as Wintermas; an independent KoiArt-inspired project for Windows, not affiliated with KoiArt.
 
-[![Download Windows preview](https://img.shields.io/badge/Download-Windows%20Preview-2ea44f?style=for-the-badge)](https://github.com/mohammadrezasmz2/winter-desktop-effects/releases)
+[![Download Windows preview](https://img.shields.io/badge/Download-Windows%20Preview-2ea44f?style=for-the-badge)](https://github.com/mohammadrezasmz2/winter-desktop-effects/releases/download/v0.2.1-preview.26/Winter-Desktop-Effects-Setup.exe)
 
 [Project details](https://github.com/mohammadrezasmz2/winter-desktop-effects) · [Watch demo](https://github.com/mohammadrezasmz2/winter-desktop-effects/blob/main/demo/demo.mp4) · [Release notes](https://github.com/mohammadrezasmz2/winter-desktop-effects/releases)
 
@@ -28,7 +28,7 @@ Bring seasonal weather to the Windows desktop with interactive snow, rain, autum
 
 | Project | What it does | Get the app |
 | --- | --- | --- |
-| [Winter Desktop Effects](https://github.com/mohammadrezasmz2/winter-desktop-effects) | Interactive desktop snow, rain and autumn effects | [Windows preview](https://github.com/mohammadrezasmz2/winter-desktop-effects/releases) |
+| [Winter Desktop Effects](https://github.com/mohammadrezasmz2/winter-desktop-effects) | Interactive desktop snow, rain and autumn effects | [Download Preview 26 EXE](https://github.com/mohammadrezasmz2/winter-desktop-effects/releases/download/v0.2.1-preview.26/Winter-Desktop-Effects-Setup.exe) |
 | [Pomodoro Timing](https://github.com/mohammadrezasmz2/pomodoro-hover-timer) | Offline focus timer, notes, habits and productivity statistics | [Windows ZIP](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/releases/latest) |
 | [Vinyl Player](https://github.com/mohammadrezasmz2/vinyl-tray-player) | Local music player with a vinyl-style interface and ambient sounds | [Windows installer & ZIP](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/latest) |
 
